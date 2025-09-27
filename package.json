@@ -1,0 +1,11 @@
+{
+  "name": "cache-implementation",
+  "version": "1.0.0",
+  "description": "MIGRATED: Python FastAPI in-memory cache (original Node project replaced)",
+  "main": "app/main.py",
+  "scripts": {
+    "start": "uvicorn app.main:app --reload",
+    "test": "pytest"
+  },
+  "notes": "This file was overwritten when the user requested migration to Python. The Python project files live in the repository root and in the 'app' package."
+}
